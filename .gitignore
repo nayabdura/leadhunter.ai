@@ -1,0 +1,41 @@
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+.pytest_cache/
+*.log
+
+# Node & Next.js
+frontend/node_modules/
+node_modules/
+frontend/.next/
+.next/
+frontend/out/
+out/
+.env*.local
+
+# LeadHunter runtime artifacts & databases
+backend/downloads/
+backend/screenshots/
+backend/sessions/
+backend/chrome_profiles/
+downloads/
+screenshots/
+sessions/
+chrome_profiles/
+*.sqlite3
+*.db
+*.db-journal
+
+# Local Environment Variables
+.env
+
+# OS metadata
+.DS_Store
+Thumbs.db
